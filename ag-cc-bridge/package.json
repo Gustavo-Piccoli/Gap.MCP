@@ -1,0 +1,26 @@
+{
+  "name": "ag-cc-bridge",
+  "version": "1.0.0",
+  "description": "Ultra-lean, zero-dependency, proxy-immune MCP stdio dispatcher for parallel Claude Code and Google Antigravity workers.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "bin": {
+    "ag-cc-bridge": "./bridge-mcp.mjs",
+    "ag-cc-console": "./bridge-console.mjs"
+  },
+  "scripts": {
+    "mcp": "node ./bridge-mcp.mjs",
+    "console": "node ./bridge-console.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "antigravity",
+    "multi-agent",
+    "sqlite"
+  ]
+}

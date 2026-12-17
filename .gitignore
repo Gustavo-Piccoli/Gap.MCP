@@ -1,0 +1,21 @@
+# Runtime data & local logs
+*.db
+*.db-wal
+*.db-shm
+*.log
+notify.sig
+logs/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Node / Python caches
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
